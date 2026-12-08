@@ -5,7 +5,7 @@ medication-reminder box built on the ESP32-C3. This repository holds no source
 code: each firmware version is published here as a GitHub release, and the
 PillTime phone app installs it on the box over your home Wi-Fi.
 
-**Latest version: 2.5.1.** See [CHANGELOG.md](CHANGELOG.md) for every version.
+**Latest version: 2.6.0.** See [CHANGELOG.md](CHANGELOG.md) for every version.
 
 ## Updating a PillBox
 
@@ -38,10 +38,10 @@ keeps running the version it had. Just try again.
 
   ```json
   {
-    "version": "2.5.1",
-    "file": "pilltime-2.5.1.bin",
-    "size": 1432688,
-    "md5": "050fe58b6b6bbdfefc2e134e3d05318e",
+    "version": "2.6.0",
+    "file": "pilltime-2.6.0.bin",
+    "size": 1438912,
+    "md5": "e34fa8832fd46a947ce392a7175c54af",
     "notes": { "en": "…", "ka": "…" }
   }
   ```
@@ -63,7 +63,7 @@ Each release must have exactly these two assets, named as the manifest says:
 
 1. Build both files with `sh firmware/release.sh "English notes" "ქართული შენიშვნები"`
    in the PillTime project. Raise `FW_VERSION` first, or no box will see the update.
-2. Create a release with the tag `fw-<version>` (for example `fw-2.5.1`) and the
+2. Create a release with the tag `fw-<version>` (for example `fw-2.6.0`) and the
    title `Firmware <version>`.
 3. Attach `pilltime-<version>.bin` and `manifest.json`.
 4. Publish it as the **latest** release. The app only reads the latest one.
