@@ -6,6 +6,21 @@ protocols automatically.
 
 Versions marked **OTA** were published here and can be installed from the app.
 
+## 2.7.0 (2026-12-08): OTA
+
+Protocol 5 (unchanged). Same behaviour as 2.6.0, with a new start-up animation.
+
+### Changed
+- **New boot animation, "Pour"** (about 3 seconds, preview: `boot-2.7.0.gif`):
+  the box outline draws itself, four pills drop into the compartments one by
+  one, the lid shuts, then the box sinks away as the **PillTime logo** and name
+  rise in under a shine. Replaces the capsule animation of 2.4.1–2.6.0.
+- **Slot lights at start-up** run from PillTime blue to icy white, one shade
+  per slot, lighting as each pill lands, then fade out. They no longer use the
+  pills' own colours or the cyan/purple/pink/amber set.
+- **Start-up sounds:** a C-E-G-C chime as each pill lands, a low thud as the lid
+  shuts, and a two-note sparkle with the shine.
+
 ## 2.6.0 (2026-12-08): OTA
 
 Protocol 5 (unchanged). `/status` adds `o` per slot (one-time doses set on the
