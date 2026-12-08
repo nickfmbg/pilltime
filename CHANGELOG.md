@@ -6,6 +6,52 @@ protocols automatically.
 
 Versions marked **OTA** were published here and can be installed from the app.
 
+## 2.6.0 (2026-12-08): OTA
+
+Protocol 5 (unchanged). `/status` adds `o` per slot (one-time doses set on the
+box); older apps ignore it.
+
+### Fixed
+- **A dose already taken rang again after the box was switched off and on**, or
+  showed again as the next dose. Answered doses are now saved and survive a
+  power cut.
+- **After a power cut the clock started at 12:00**, so doses could ring at the
+  wrong time. The box now saves its clock every 10 minutes, resumes from there,
+  and rings nothing until the time is confirmed by Wi-Fi, the app or the patient.
+  Without Wi-Fi it opens the set-time screen with the saved time filled in.
+- **Doses were skipped** when they came due while the box showed another screen
+  (schedule, add a dose, modes) or another alarm. Every dose now waits in line
+  and rings as soon as the box is free, up to 30 minutes late.
+- **Doses due at the same time:** only the first rang. They now ring **one after
+  another**; the screen shows how many are still waiting (`+1`).
+- **Finding a slot or previewing a sound during an alarm** ended the alarm and
+  logged the dose as missed. It now pauses the alarm, which rings again after.
+- **A box whose router was down at start-up** stayed offline until restarted.
+  It now tries the network again every minute.
+- **"Without Wi-Fi" was forgotten after a power cut**, so the mode menu came
+  back every time. The choice is now kept.
+
+### Changed
+- **To confirm a dose, hold both pads for about 1.5 seconds.** A bar fills while
+  you hold. A single touch, a brush or a hand resting on the box no longer marks
+  a dose as taken.
+- An unanswered dose rings until it is 30 minutes late, but always for at least
+  10 minutes, then counts as missed.
+- **Doses added on the box are one-time:** each rings the next time the clock
+  reaches it and disappears once taken or missed. Up to 8 per slot.
+- **Remove a slot on the box:** on the schedule screen (hold left 3 s), tap the
+  right pad to choose a slot (it lights up), then hold both pads 1.5 s. The slot
+  is cleared and the PillTime app removes that pill too.
+- On the schedule screen, a tap on the left pad goes back; switching the screen
+  language is now a 3-second hold on the right pad.
+- The schedule and add-a-dose screens return to the clock after 60 seconds
+  untouched.
+
+### Works best with
+- PillTime app 1.4.1, which removes a pill cleared on the box and keeps checking
+  an offline box every minute so it reconnects on its own. Older apps work, but
+  keep a pill cleared on the box and put its schedule back.
+
 ## 2.5.1 (2026-12-07): OTA
 
 Protocol 5 (unchanged). Built from the 2.4.1 code, numbered above 2.5.0 so that
