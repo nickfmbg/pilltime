@@ -108,3 +108,15 @@ Updates travel over HTTPS from GitHub to the phone, then over your local
 network to the box. The MD5 checksum protects against a damaged download, not
 against a hostile device: anyone who can reach the box on your Wi-Fi can send it
 commands, including a firmware image. Keep your home Wi-Fi password private.
+
+## Copyright and licence
+
+© 2026 nikolozi zarkua. All rights reserved.
+
+The PillTime app and PillBox firmware published in this repository's releases
+are provided only for updating PillTime apps and PillBox devices. They are not
+open source: you may not copy, modify, redistribute or sell them, in whole or
+in part, without written permission.
+
+PillTime uses open-source software from other authors under their own
+licences; see [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
